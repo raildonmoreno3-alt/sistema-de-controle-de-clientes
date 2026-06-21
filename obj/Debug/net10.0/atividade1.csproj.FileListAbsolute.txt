@@ -1,0 +1,14 @@
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\bin\Debug\net10.0\atividade1.exe
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\bin\Debug\net10.0\atividade1.deps.json
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\bin\Debug\net10.0\atividade1.runtimeconfig.json
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\bin\Debug\net10.0\atividade1.dll
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\bin\Debug\net10.0\atividade1.pdb
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.AssemblyInfoInputs.cache
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.AssemblyInfo.cs
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.csproj.CoreCompileInputs.cache
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.dll
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\refint\atividade1.dll
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.pdb
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\atividade1.genruntimeconfig.cache
+C:\Users\Josefa\OneDrive\Desktop\atividade senai\backend1\atividade1\obj\Debug\net10.0\ref\atividade1.dll
